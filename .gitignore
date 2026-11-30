@@ -2,3 +2,9 @@
 __pycache__/
 .ipynb_checkpoints/
 **/data/FashionMNIST/
+
+/00_Pytorch_&_DL_Basics/CodeCellGetter.py
+/00_Pytorch_&_DL_Basics/Phase_0_Completion_Report.md
+/00_Pytorch_&_DL_Basics/test.ipynb
+
+/01_Automatic_Differentiation/Phase_1_Completion_Report.md
